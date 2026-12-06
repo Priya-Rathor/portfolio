@@ -25,20 +25,22 @@ export default function About() {
             <div className="relative space-y-4 text-gray-300 leading-relaxed">
               <p>
                 Hi, I'm <span className="font-semibold text-white">Priya</span>. I'm a GenAI engineer
-                in Agra, and for the last two years I've been building RAG pipelines, AI agents and
-                voice bots that real teams use every day.
+                in Agra with a little over two years of putting LLMs into production: RAG pipelines,
+                agents, voice bots and the automation that connects them to the tools a team already uses.
               </p>
               <p>
-                At <span className="text-white">WebBee Global</span> I built our hiring system from
-                scratch. It scores every resume against the job and writes down why, a voice agent
-                runs the first screening call, and an auto-scored test covers the technical round.
-                Our recruiters now do about <span className="text-white">70% less</span> by hand.
+                At <span className="text-white">Webbee</span> I built our recruitment system from
+                scratch. It scores every resume against the job and writes down why, a voice agent runs
+                the first screening call, and an auto-scored test covers the technical round. Our
+                recruiters now do about <span className="text-white">70% less</span> by hand. Before
+                that, at <span className="text-white">OMR India</span>, I built RAG pipelines and kept
+                four LLM services running on AWS at 99%+ uptime.
               </p>
               <p>
-                Before that I spent a year at <span className="text-white">OMR India</span> building
-                RAG pipelines and keeping four LLM services running on AWS, and a few months
-                freelancing on generative video. I studied maths before computers, which is probably
-                why I still enjoy problems with a right answer.
+                On the side I build <span className="text-white">QRT Studio</span>, a text-to-video tool
+                that runs on self-hosted models, which is how I ended up caring a lot about VRAM. I
+                studied maths before computers, so I still enjoy problems that have a right answer. I'm
+                open to full-time roles and to freelance or contract work.
               </p>
 
               <div className="pt-6">
