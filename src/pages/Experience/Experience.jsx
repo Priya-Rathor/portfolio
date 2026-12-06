@@ -1,5 +1,5 @@
 import React from "react";
-import { Cpu, Cloud, Layers } from "lucide-react";
+import { Cpu, Cloud } from "lucide-react";
 
 const ExperienceCard = ({
   title,
@@ -53,26 +53,18 @@ const ExperienceSection = () => {
     {
       icon: Cpu,
       title: "Applied AI Engineer",
-      company: "WebBee Global",
+      company: "Webbee Esolutions Pvt Ltd",
       period: "Apr 2026 – Present",
       description:
-        "Built our hiring system end to end: LLM resume scoring with a written reason for every shortlist, AI voice interviews with transcripts and scorecards, and an auto-scored test round, all tied together with n8n. Recruiters now do about 70% less manual work.",
-    },
-    {
-      icon: Layers,
-      title: "AI Developer (Freelance)",
-      company: "Loop Techno Systems",
-      period: "Jan 2026 – Mar 2026",
-      description:
-        "Three months on generative video. Trained and fine-tuned GAN and LLM-based models, ran large models on small GPUs with AirLLM, and ran a lot of experiments to get better output, faster.",
+        "I built the Webbee Recruitment Process, our internal hiring system: job creation, application intake, LLM resume screening with a written reason for every shortlist, AI voice interviews with transcripts and scorecards, and an auto-scored assessment round, all wired together with n8n and webhooks. Recruiters now do about 70% less manual work.",
     },
     {
       icon: Cloud,
-      title: "Python Developer (GenAI)",
-      company: "OMR India Outsources",
-      period: "Nov 2024 – Dec 2025",
+      title: "GenAI / AI-ML Developer",
+      company: "OMR India Outsources Pvt. Ltd.",
+      period: "Nov 2024 – May 2026",
       description:
-        "Built RAG pipelines with LangChain, FAISS and Weaviate that searched large document sets in under a second. Traced chains in LangSmith to catch hallucinations, and ran four LLM APIs on AWS with FastAPI and Docker at 99%+ uptime.",
+        "Built RAG pipelines end to end, from ingestion and chunking to retrieval, with LangChain, LangGraph, FAISS and Weaviate, and got queries over large document sets under a second. Brought GPT and Mistral into production apps with LangSmith tracing to cut hallucinations, ran four LLM services on AWS with FastAPI, Docker and GitHub Actions at 99%+ uptime, and automated business workflows with n8n and Make.com.",
     },
   ];
 
@@ -99,10 +91,10 @@ const ExperienceSection = () => {
               <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 blur-3xl rounded-full" />
             </div>
             <p className="text-lg md:text-xl text-gray-400 font-medium tracking-wide text-center max-w-2xl">
-              Two years, three teams, one habit: ship it, then measure it.
+              Two-plus years of shipping GenAI to production, and one habit: ship it, then measure it.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
             {experiences.map((exp, index) => (
               <ExperienceCard key={index} {...exp} />
             ))}
