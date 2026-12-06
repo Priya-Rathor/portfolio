@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8eb"/><stop offset="1" stop-color="#fdecc8"/></linearGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#92400e" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <circle cx="1100" cy="120" r="260" fill="#fbbf24" opacity="0.18"/>
+
+  <text x="80" y="110" fill="#b45309" font-size="22" font-weight="700" letter-spacing="4">SMART HIRE AI · RESUME SEARCH</text>
+  <text x="80" y="165" fill="#1c1917" font-size="50" font-weight="700">Ask your resume pile anything</text>
+
+  <!-- search -->
+  <g filter="url(#sh)" transform="translate(80,210)">
+    <rect width="1040" height="96" rx="48" fill="#ffffff"/>
+    <circle cx="58" cy="48" r="16" fill="none" stroke="#a8a29e" stroke-width="4"/><path d="M70 60l14 14" stroke="#a8a29e" stroke-width="4" stroke-linecap="round"/>
+    <text x="104" y="57" fill="#292524" font-size="25">React developers with 2+ years and a CS degree</text>
+    <rect x="896" y="18" width="126" height="60" rx="30" fill="#1c1917"/><text x="959" y="56" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">Search</text>
+  </g>
+
+  <text x="80" y="370" fill="#78716c" font-size="19">412 resumes searched · 3 strong matches · ranked by the LLM</text>
+
+  <!-- results -->
+  <g font-size="18">
+    <g filter="url(#sh)" transform="translate(80,400)">
+      <rect width="1040" height="150" rx="24" fill="#ffffff"/>
+      <circle cx="74" cy="75" r="40" fill="#fde68a"/><text x="74" y="85" text-anchor="middle" fill="#92400e" font-size="26" font-weight="700">RS</text>
+      <text x="140" y="62" fill="#1c1917" font-size="26" font-weight="700">Riya S.</text>
+      <text x="140" y="94" fill="#78716c">Frontend engineer · 3 yrs · B.Tech CSE</text>
+      <g transform="translate(140,110)" font-size="15" font-weight="600"><rect width="74" height="28" rx="14" fill="#fef3c7"/><text x="37" y="19" text-anchor="middle" fill="#92400e">React</text><rect x="84" width="104" height="28" rx="14" fill="#fef3c7"/><text x="136" y="19" text-anchor="middle" fill="#92400e">TypeScript</text><rect x="198" width="70" height="28" rx="14" fill="#fef3c7"/><text x="233" y="19" text-anchor="middle" fill="#92400e">Next</text></g>
+      <text x="1000" y="70" text-anchor="end" fill="#1c1917" font-size="40" font-weight="800">94</text>
+      <rect x="800" y="96" width="200" height="12" rx="6" fill="#f5f5f4"/><rect x="800" y="96" width="188" height="12" rx="6" fill="url(#bar)"/>
+    </g>
+    <g filter="url(#sh)" transform="translate(80,574)">
+      <rect width="1040" height="150" rx="24" fill="#ffffff"/>
+      <circle cx="74" cy="75" r="40" fill="#bbf7d0"/><text x="74" y="85" text-anchor="middle" fill="#166534" font-size="26" font-weight="700">MA</text>
+      <text x="140" y="62" fill="#1c1917" font-size="26" font-weight="700">Mohit A.</text>
+      <text x="140" y="94" fill="#78716c">Full-stack developer · 2.5 yrs · MCA</text>
+      <g transform="translate(140,110)" font-size="15" font-weight="600"><rect width="74" height="28" rx="14" fill="#dcfce7"/><text x="37" y="19" text-anchor="middle" fill="#166534">React</text><rect x="84" width="72" height="28" rx="14" fill="#dcfce7"/><text x="120" y="19" text-anchor="middle" fill="#166534">Node</text><rect x="166" width="100" height="28" rx="14" fill="#dcfce7"/><text x="216" y="19" text-anchor="middle" fill="#166534">MongoDB</text></g>
+      <text x="1000" y="70" text-anchor="end" fill="#1c1917" font-size="40" font-weight="800">88</text>
+      <rect x="800" y="96" width="200" height="12" rx="6" fill="#f5f5f4"/><rect x="800" y="96" width="176" height="12" rx="6" fill="url(#bar)"/>
+    </g>
+    <g filter="url(#sh)" transform="translate(80,748)" opacity="0.75">
+      <rect width="1040" height="150" rx="24" fill="#ffffff"/>
+      <circle cx="74" cy="75" r="40" fill="#e0e7ff"/><text x="74" y="85" text-anchor="middle" fill="#3730a3" font-size="26" font-weight="700">ZK</text>
+      <text x="140" y="62" fill="#1c1917" font-size="26" font-weight="700">Zara K.</text>
+      <text x="140" y="94" fill="#78716c">UI developer · 2 yrs · BCA</text>
+      <g transform="translate(140,110)" font-size="15" font-weight="600"><rect width="74" height="28" rx="14" fill="#e0e7ff"/><text x="37" y="19" text-anchor="middle" fill="#3730a3">React</text><rect x="84" width="86" height="28" rx="14" fill="#e0e7ff"/><text x="127" y="19" text-anchor="middle" fill="#3730a3">Tailwind</text></g>
+      <text x="1000" y="70" text-anchor="end" fill="#1c1917" font-size="40" font-weight="800">71</text>
+      <rect x="800" y="96" width="200" height="12" rx="6" fill="#f5f5f4"/><rect x="800" y="96" width="142" height="12" rx="6" fill="url(#bar)"/>
+    </g>
+  </g>
+  <text x="80" y="950" fill="#a8a29e" font-size="20">Gemini parses each PDF · FAISS finds candidates · the LLM ranks them</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04131c"/><stop offset="1" stop-color="#062a33"/></linearGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e3a4a"/><stop offset="1" stop-color="#0b2733"/></linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2a12"/><stop offset="1" stop-color="#22190b"/></linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1640"/><stop offset="1" stop-color="#1a0f29"/></linearGradient>
+    <linearGradient id="t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12321f"/><stop offset="1" stop-color="#0b2114"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <circle cx="1080" cy="900" r="320" fill="#22d3ee" opacity="0.07"/>
+
+  <text x="80" y="110" fill="#67e8f9" font-size="22" font-weight="600" letter-spacing="4">TALKSYNC · CHROME EXTENSION</text>
+  <text x="80" y="165" fill="#ecfeff" font-size="50" font-weight="700">Live captions, in your language</text>
+
+  <!-- call window -->
+  <g filter="url(#sh)" transform="translate(80,210)">
+    <rect width="1040" height="640" rx="28" fill="#0a1a22" stroke="#16323d"/>
+    <circle cx="40" cy="36" r="8" fill="#f87171"/><circle cx="66" cy="36" r="8" fill="#fbbf24"/><circle cx="92" cy="36" r="8" fill="#34d399"/>
+    <text x="520" y="43" text-anchor="middle" fill="#64748b" font-size="18">Weekly product sync</text>
+
+    <!-- tiles -->
+    <g transform="translate(28,70)">
+      <rect width="484" height="230" rx="18" fill="url(#t1)"/>
+      <circle cx="242" cy="96" r="44" fill="#155e75"/><rect x="182" y="150" width="120" height="70" rx="40" fill="#155e75"/>
+      <rect x="18" y="190" width="96" height="28" rx="14" fill="#000" fill-opacity="0.45"/><text x="66" y="210" text-anchor="middle" fill="#e2e8f0" font-size="15">Lucía</text>
+      <rect x="2" y="2" width="480" height="226" rx="17" fill="none" stroke="#22d3ee" stroke-width="3"/>
+    </g>
+    <g transform="translate(528,70)">
+      <rect width="484" height="230" rx="18" fill="url(#t2)"/>
+      <circle cx="242" cy="96" r="44" fill="#92400e"/><rect x="182" y="150" width="120" height="70" rx="40" fill="#92400e"/>
+      <rect x="18" y="190" width="96" height="28" rx="14" fill="#000" fill-opacity="0.45"/><text x="66" y="210" text-anchor="middle" fill="#e2e8f0" font-size="15">Priya</text>
+    </g>
+    <g transform="translate(28,316)">
+      <rect width="484" height="230" rx="18" fill="url(#t3)"/>
+      <circle cx="242" cy="96" r="44" fill="#6b21a8"/><rect x="182" y="150" width="120" height="70" rx="40" fill="#6b21a8"/>
+      <rect x="18" y="190" width="96" height="28" rx="14" fill="#000" fill-opacity="0.45"/><text x="66" y="210" text-anchor="middle" fill="#e2e8f0" font-size="15">Kenji</text>
+    </g>
+    <g transform="translate(528,316)">
+      <rect width="484" height="230" rx="18" fill="url(#t4)"/>
+      <circle cx="242" cy="96" r="44" fill="#166534"/><rect x="182" y="150" width="120" height="70" rx="40" fill="#166534"/>
+      <rect x="18" y="190" width="96" height="28" rx="14" fill="#000" fill-opacity="0.45"/><text x="66" y="210" text-anchor="middle" fill="#e2e8f0" font-size="15">Amara</text>
+    </g>
+
+    <!-- caption overlay -->
+    <g transform="translate(130,450)">
+      <rect width="780" height="150" rx="22" fill="#020617" fill-opacity="0.88" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <rect x="28" y="24" width="96" height="32" rx="16" fill="#164e63"/><text x="76" y="46" text-anchor="middle" fill="#a5f3fc" font-size="16" font-weight="700">ES → EN</text>
+      <text x="142" y="47" fill="#94a3b8" font-size="20" font-style="italic">¿Empezamos con la demo del nuevo panel?</text>
+      <text x="28" y="108" fill="#f8fafc" font-size="30" font-weight="600">“Shall we start with the demo of the new panel?”</text>
+    </g>
+  </g>
+
+  <!-- extension popup -->
+  <g filter="url(#sh)" transform="translate(830,236)">
+    <rect width="270" height="150" rx="22" fill="#ecfeff"/>
+    <circle cx="36" cy="40" r="8" fill="#10b981"/>
+    <text x="54" y="47" fill="#0e7490" font-size="20" font-weight="700">TalkSync · live</text>
+    <text x="26" y="88" fill="#155e75" font-size="16">Translate to</text>
+    <rect x="26" y="100" width="218" height="34" rx="10" fill="#cffafe"/><text x="40" y="123" fill="#0e7490" font-size="17" font-weight="600">English</text>
+    <text x="230" y="123" text-anchor="end" fill="#0e7490" font-size="15">▾</text>
+  </g>
+
+  <text x="80" y="920" fill="#5b7a86" font-size="20">FastAPI over WebSockets · Gemini, with Google Translate as a fallback</text>
+</svg>

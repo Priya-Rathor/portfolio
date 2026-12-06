@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#0c2a3a"/></linearGradient>
+    <linearGradient id="tealbar" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.45"/></filter>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#grid)"/>
+  <circle cx="1050" cy="130" r="260" fill="#2dd4bf" opacity="0.08"/>
+  <circle cx="120" cy="900" r="300" fill="#38bdf8" opacity="0.07"/>
+
+  <text x="80" y="110" fill="#5eead4" font-size="22" font-weight="600" letter-spacing="4">WEBBEE · INTERNAL TOOL</text>
+  <text x="80" y="165" fill="#f1f5f9" font-size="50" font-weight="700">Hiring pipeline, on autopilot</text>
+
+  <!-- pipeline -->
+  <g font-size="20" font-weight="600">
+    <g transform="translate(80,230)">
+      <rect width="190" height="70" rx="16" fill="#0f2235" stroke="#1f3b52"/><text x="95" y="43" text-anchor="middle" fill="#cbd5e1">Job posted</text>
+    </g>
+    <path d="M276 265h34" stroke="#2dd4bf" stroke-width="3"/>
+    <g transform="translate(316,230)">
+      <rect width="190" height="70" rx="16" fill="#0f2235" stroke="#1f3b52"/><text x="95" y="43" text-anchor="middle" fill="#cbd5e1">Resumes in</text>
+    </g>
+    <path d="M512 265h34" stroke="#2dd4bf" stroke-width="3"/>
+    <g transform="translate(552,230)">
+      <rect width="190" height="70" rx="16" fill="#123b44" stroke="#2dd4bf"/><text x="95" y="43" text-anchor="middle" fill="#ccfbf1">LLM scoring</text>
+    </g>
+    <path d="M748 265h34" stroke="#2dd4bf" stroke-width="3"/>
+    <g transform="translate(788,230)">
+      <rect width="190" height="70" rx="16" fill="#0f2235" stroke="#1f3b52"/><text x="95" y="43" text-anchor="middle" fill="#cbd5e1">Voice screen</text>
+    </g>
+    <path d="M984 265h34" stroke="#2dd4bf" stroke-width="3"/>
+    <g transform="translate(1024,230)">
+      <rect width="96" height="70" rx="16" fill="#2dd4bf"/><text x="48" y="44" text-anchor="middle" fill="#042f2e" font-size="24">✓</text>
+    </g>
+  </g>
+
+  <!-- candidate card -->
+  <g filter="url(#sh)" transform="translate(80,360)">
+    <rect width="600" height="420" rx="26" fill="#0e1d2f" stroke="#1f3b52"/>
+    <text x="36" y="62" fill="#94a3b8" font-size="18" font-weight="600" letter-spacing="2">SHORTLIST · BACKEND ENGINEER</text>
+    <g transform="translate(36,96)">
+      <circle cx="30" cy="30" r="30" fill="#134e4a"/><text x="30" y="39" text-anchor="middle" fill="#5eead4" font-size="22" font-weight="700">AK</text>
+      <text x="80" y="24" fill="#f8fafc" font-size="24" font-weight="600">Candidate A-112</text>
+      <text x="80" y="54" fill="#94a3b8" font-size="18">4 yrs · FastAPI · RAG in production</text>
+      <text x="528" y="34" text-anchor="end" fill="#5eead4" font-size="34" font-weight="700">92%</text>
+    </g>
+    <rect x="36" y="180" width="528" height="12" rx="6" fill="#1e293b"/><rect x="36" y="180" width="486" height="12" rx="6" fill="url(#tealbar)"/>
+    <text x="36" y="234" fill="#e2e8f0" font-size="19" font-weight="600">Why this shortlist</text>
+    <g fill="#94a3b8" font-size="18">
+      <circle cx="44" cy="266" r="4" fill="#2dd4bf"/><text x="60" y="272">Shipped two RAG services on AWS</text>
+      <circle cx="44" cy="302" r="4" fill="#2dd4bf"/><text x="60" y="308">Matches 9 of 11 must-have skills</text>
+      <circle cx="44" cy="338" r="4" fill="#fbbf24"/><text x="60" y="344">No Kubernetes yet. Ask in round 2</text>
+    </g>
+    <g transform="translate(36,368)" font-size="15" font-weight="600">
+      <rect width="98" height="30" rx="15" fill="#134e4a"/><text x="49" y="20" text-anchor="middle" fill="#99f6e4">Python</text>
+      <rect x="108" width="104" height="30" rx="15" fill="#134e4a"/><text x="160" y="20" text-anchor="middle" fill="#99f6e4">FastAPI</text>
+      <rect x="222" width="88" height="30" rx="15" fill="#134e4a"/><text x="266" y="20" text-anchor="middle" fill="#99f6e4">FAISS</text>
+      <rect x="320" width="80" height="30" rx="15" fill="#134e4a"/><text x="360" y="20" text-anchor="middle" fill="#99f6e4">AWS</text>
+    </g>
+  </g>
+
+  <!-- voice call card -->
+  <g filter="url(#sh)" transform="translate(720,360)">
+    <rect width="400" height="250" rx="26" fill="#0e1d2f" stroke="#1f3b52"/>
+    <circle cx="44" cy="52" r="9" fill="#f43f5e"/>
+    <text x="64" y="59" fill="#f1f5f9" font-size="20" font-weight="600">Screening call</text>
+    <text x="364" y="59" text-anchor="end" fill="#94a3b8" font-size="18">06:42</text>
+    <g fill="#38bdf8">
+      <rect x="40" y="118" width="10" height="40" rx="5"/><rect x="62" y="104" width="10" height="68" rx="5"/><rect x="84" y="126" width="10" height="24" rx="5"/>
+      <rect x="106" y="94" width="10" height="88" rx="5"/><rect x="128" y="112" width="10" height="52" rx="5"/><rect x="150" y="100" width="10" height="76" rx="5"/>
+      <rect x="172" y="122" width="10" height="32" rx="5"/><rect x="194" y="108" width="10" height="60" rx="5"/><rect x="216" y="96" width="10" height="84" rx="5"/>
+      <rect x="238" y="116" width="10" height="44" rx="5"/><rect x="260" y="104" width="10" height="68" rx="5"/><rect x="282" y="124" width="10" height="28" rx="5"/>
+      <rect x="304" y="110" width="10" height="56" rx="5"/><rect x="326" y="120" width="10" height="36" rx="5"/><rect x="348" y="114" width="10" height="48" rx="5"/>
+    </g>
+    <text x="40" y="218" fill="#94a3b8" font-size="17">STT → LLM → TTS · transcript saved</text>
+  </g>
+
+  <!-- stat card -->
+  <g filter="url(#sh)" transform="translate(720,640)">
+    <rect width="400" height="140" rx="26" fill="#2dd4bf"/>
+    <text x="36" y="86" fill="#042f2e" font-size="60" font-weight="800">−70%</text>
+    <text x="236" y="64" fill="#064e3b" font-size="18" font-weight="600">manual work</text>
+    <text x="236" y="92" fill="#064e3b" font-size="18" font-weight="600">for recruiters</text>
+  </g>
+
+  <text x="80" y="880" fill="#64748b" font-size="20">LLM resume scoring · voice interviews · auto-scored tests · n8n + webhooks</text>
+</svg>
