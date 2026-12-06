@@ -7,7 +7,7 @@ const projects = [
   {
     title: "Webbee Recruitment Process",
     description:
-      "Our hiring team used to spend days reading resumes and chasing candidates. I replaced that with one automated pipeline, from job posting to final handover. An LLM scores every applicant against the role using a vector database and writes down why, a voice agent (speech-to-text, LLM, text-to-speech) runs the screening call, and an auto-scored test covers the technical round. n8n and webhooks tie it together, and recruiters now do about 70% less by hand.",
+      "Our recruiters used to spend days reading resumes and chasing candidates. Now one pipeline does the first pass: an LLM scores every applicant against the role and explains why, a voice agent runs the screening call, and an auto-scored test covers the technical round. Recruiters do about 70% less by hand.",
     link: "/projects/recruitment.svg",
     color: "#2dd4bf",
     tag: "Internal tool at Webbee",
@@ -15,7 +15,7 @@ const projects = [
   {
     title: "QRT Studio",
     description:
-      "Type one line and get a storyboard, then a video. A self-hosted Mistral-7B (run with llama.cpp and tuned with LoRA) turns a rough idea into a shot-by-shot script, and LTX-2 and FLUX render the video and stills behind FastAPI services. Getting it to run well on RunPod meant quantization, CPU offloading and bfloat16, which cut VRAM use by about 35%. Content that used to take hours now takes roughly 80% less time.",
+      "Type one line, get a storyboard, then a video. A self-hosted Mistral-7B turns the idea into a shot-by-shot script, and LTX-2 and FLUX render it. Quantization and bfloat16 on RunPod cut VRAM use by about 35%, and content now takes roughly 80% less time to make.",
     link: "/projects/qrt-studio.svg",
     color: "#e879f9",
     tag: "Side project · not public yet",
@@ -23,7 +23,7 @@ const projects = [
   {
     title: "Business Doctor",
     description:
-      "A business advisor agent for people starting out. It talks you through market positioning, financial planning, operations and competitors, using LangGraph agents and Graph RAG over FAISS, ChromaDB and Neo4j so its answers stay grounded. The model is fine-tuned and runs locally, with FastAPI services on AWS SageMaker, PostgreSQL, MongoDB and Redis underneath, and LangSmith watching every run.",
+      "A business advisor for people starting out. It talks you through positioning, finances, operations and competitors, using LangGraph agents and Graph RAG over FAISS, ChromaDB and Neo4j so answers stay grounded. Runs on a locally fine-tuned model, served with FastAPI on AWS SageMaker.",
     link: "https://i.postimg.cc/J7T03c99/Screenshot-2025-07-02-134909.png",
     color: "#5196fd",
     githubLink: "https://github.com/Priya-Rathor/AIBusinessDoctors",
