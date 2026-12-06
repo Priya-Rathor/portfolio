@@ -30,49 +30,6 @@ const projects = [
     liveLink: "https://businessdoctorclientfrontend.vercel.app/",
   },
   {
-    title: "TalkSync",
-    description:
-      "A Chrome extension that puts live translated captions on top of Google Meet, so people who don't share a language can still follow the call. Captions stream to a FastAPI server over a WebSocket, Gemini translates them, and Google Translate takes over if Gemini is down.",
-    link: "/projects/talksync.svg",
-    color: "#22d3ee",
-    githubLink: "https://github.com/Priya-Rathor/TalkSync-AI",
-  },
-  {
-    title: "Smart Hire AI",
-    description:
-      "Upload a pile of resume PDFs, then search them the way you'd ask a colleague: \"React developers with two years and a CS degree\". Every resume becomes a structured profile in FAISS, and an LLM ranks the best matches. React and Node on the front, a FastAPI service with Gemini doing the AI work.",
-    link: "/projects/smart-hire.svg",
-    color: "#a78bfa",
-    githubLink: "https://github.com/Priya-Rathor/Smart_Hire_AI",
-  },
-  {
-    title: "Reddit Persona Analyzer",
-    description:
-      "Give it a Reddit username and it reads that person's public posts and comments, then writes up a persona: recurring interests, tone, writing style and overall sentiment. Handy for UX research, and a little unsettling to try on yourself.",
-    link: "https://i.postimg.cc/N0NMDjsh/Screenshot-17.png",
-    color: "#f97316",
-    githubLink: "https://github.com/Priya-Rathor/reddit_persona_analyzer",
-    liveLink: "https://priya-rathor.github.io/reddit_persona_analyzer/",
-  },
-  {
-    title: "ChatWithDoc",
-    description:
-      "Upload a PDF or Word file and ask it questions. It splits the document into chunks, finds the relevant ones with sentence-transformers and FAISS, and Gemini writes the answer along with the passages it used, so you can check it instead of trusting the model.",
-    link: "https://i.postimg.cc/rshsnyCR/Screenshot-18.png",
-    color: "#10b981",
-    githubLink: "https://github.com/Priya-Rathor/chatwithDoc",
-    liveLink: "https://priya-rathor.github.io/chatwithDoc/",
-  },
-  {
-    title: "NeoCareerAI",
-    description:
-      "A career assistant I built for a GenAI agents hackathon. It helps you write a resume, look for jobs, pick interview topics and run mock interviews, with LangGraph sending each request to the right helper.",
-    link: "https://i.postimg.cc/3rpHtx1s/Screenshot-19.png",
-    color: "#5196fd",
-    githubLink: "https://github.com/Priya-Rathor/NeoCareerAI",
-    liveLink: "https://priya-rathor.github.io/NeoCareerAI/",
-  },
-  {
     title: "AI_INNOV_JAM",
     description:
       "A FastAPI backend that grades student answers against a model answer using GPT, Gemini and Groq, so you can compare how each model scores the same response. It returns a score and one line of feedback, and can pull question-answer pairs out of raw text.",
@@ -89,15 +46,6 @@ const projects = [
     color: "#5196fd",
     githubLink: "https://github.com/Priya-Rathor/Onscreen-Marketing-System",
     liveLink: "https://is10live.com/",
-  },
-  {
-    title: "Book Recommender System",
-    description:
-      "Book recommendations using collaborative filtering on the Book-Crossing ratings data, plus a list of the most popular titles. Served through a small Flask app. It's on Render's free plan, so the first load can take a minute.",
-    link: "https://i.postimg.cc/QdgLx3xs/Screenshot-2025-07-28-112117.png",
-    color: "#eab308",
-    githubLink: "https://github.com/Priya-Rathor/BookRecommenderSystem",
-    liveLink: "https://bookrecommendersystem-l6s0.onrender.com/",
   },
 ];
 
