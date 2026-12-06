@@ -170,7 +170,11 @@ function Card({
               src={url}
               alt={`${title} screenshot`}
               loading="lazy"
-              className="w-full h-full object-cover object-top bg-zinc-800"
+              className={
+                url.includes("opengraph.githubassets.com")
+                  ? "w-full h-full object-contain bg-white p-6"
+                  : "w-full h-full object-cover object-top bg-zinc-800"
+              }
               initial={{ scale: 1 }}
               whileHover={{ scale: 1.05 }}
               transition={{ duration: 0.4 }}
