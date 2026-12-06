@@ -27,24 +27,27 @@ const GridBackground = () => {
 export default function Hero() {
   const words = [
     "GenAI Engineer",
-    "RAG & AI agents",
-    "Voice bots that make calls",
-    "LangChain · LangGraph · FastAPI"
+    "RAG pipelines & AI agents",
+    "Voice agents that run real calls",
+    "AI/ML solutions consultant"
   ];
 
   const [code] = useState(`
 const priya = {
-    role: 'Applied AI Engineer @ WebBee Global',
+    role: 'Applied AI Engineer @ Webbee',
     basedIn: 'Agra, India',
-    shipping: ['RAG pipelines', 'AI agents', 'voice bots'],
+    builds: ['RAG pipelines', 'AI agents', 'voice agents'],
     stack: [
-        'Python', 'LangChain', 'LangGraph', 'LangSmith',
-        'FastAPI', 'FAISS', 'Pinecone', 'AWS', 'n8n'
+        'Python', 'LangChain', 'LangGraph', 'MCP',
+        'FastAPI', 'FAISS', 'Qdrant', 'AWS', 'n8n'
     ],
-    lastWin: 'recruiters do ~70% less manual work',
-    fuel: 'chai',
+    wins: {
+        recruiterWork: '-70%',
+        uptime: '99%+ across 4 LLM services',
+        vram: '-35% on QRT Studio'
+    },
     openTo: ['full-time', 'freelance', 'contract'],
-    yearsShippingGenAI: 2
+    yearsInProduction: 2
 };
   `);
 
@@ -106,8 +109,8 @@ const priya = {
               </div>
               <div className="relative mb-8 sm:mb-12 max-w-xl">
                 <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  I build AI that takes boring work off people's plates. At WebBee Global I built
-                  our hiring pipeline end to end, and before that I ran RAG services on AWS at OMR India.
+                  I build AI that takes boring work off people's plates. At Webbee I built our
+                  hiring pipeline end to end, and before that I ran RAG services on AWS at OMR India.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
@@ -128,6 +131,19 @@ const priya = {
                   </span>
                 </a>
               </div>
+              <dl className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-xl">
+                {[
+                  ["70%", "less recruiter busywork"],
+                  ["80%", "faster video content"],
+                  ["99%+", "uptime, 4 LLM services"],
+                  ["<1s", "retrieval on big corpora"],
+                ].map(([value, label]) => (
+                  <div key={label} className="rounded-xl border border-gray-700/60 bg-gray-900/50 px-3 py-3">
+                    <dt className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-teal-300 bg-clip-text text-transparent">{value}</dt>
+                    <dd className="mt-1 text-xs text-gray-400 leading-snug">{label}</dd>
+                  </div>
+                ))}
+              </dl>
               <div className="hidden lg:block absolute left-[5.5rem] top-[2.3rem] animate-float-slow">
                 <div className="px-4 py-2 rounded-lg bg-purple-500/10 border border-purple-500/20 text-purple-400">
                   <span className="inline-flex items-center gap-1.5"><Wand2 className="w-4 h-4" /> RAG</span>
