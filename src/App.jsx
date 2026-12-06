@@ -1,45 +1,26 @@
-import React, { useState } from "react";
 import "./assets/css/index.css";
-import Experience from "./pages/Experience/Experience";
-import Contact from "./pages/Contact/Contact";
-import Projects from "./pages/Projects/Projects";
-import Header from "./pages/Header/Header";
-import Hero from "./pages/Hero/Hero";
-import Skills from "./pages/Skills/Skills";
-import Education from "./pages/Education/Education";
-import Blog from "./pages/blog/blog";
-
-import { Route, Routes } from "react-router-dom";
+import Nav from "./site/Nav";
+import Hero from "./site/Hero";
+import Work from "./site/Work";
+import Projects from "./site/Projects";
+import Experience from "./site/Experience";
+import About from "./site/About";
+import Contact from "./site/Contact";
+import Footer from "./site/Footer";
 
 export default function App() {
-  const [isOnePage, setIsOnePage] = useState(false); // Toggle state
-
   return (
     <>
-      <Header />
-      {/* Conditional Rendering */}
-      {isOnePage ? (
-        // One-Page Mode: Render all components together
-        <>
-          <Hero />
-          <Skills />
-          <Experience />
-          <Education />
-          <Contact />
-        </>
-      ) : (
-        // Router Mode: Use routes for navigation
-        <Routes>`
-          <Route path="/" element={<Hero />} />
-          <Route path="/skills" element={<Skills />} />
-          <Route path="/experience" element={<Experience />} />
-          <Route path="/education" element={<Education />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/blog" element={ <Blog />} />
-        
-        </Routes>
-      )}
+      <Nav />
+      <main>
+        <Hero />
+        <Work />
+        <Projects />
+        <Experience />
+        <About />
+        <Contact />
+      </main>
+      <Footer />
     </>
   );
 }
