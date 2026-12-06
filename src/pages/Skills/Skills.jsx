@@ -10,6 +10,7 @@ import {
   FaGitAlt,
   FaLinux,
   FaFigma,
+  FaMicrosoft,
 } from "react-icons/fa";
 import {
   SiFastapi,
@@ -29,6 +30,7 @@ import {
   SiGooglegemini,
   SiRedis,
   SiN8N,
+  SiZoho,
 } from "react-icons/si";
 import { BsStars } from "react-icons/bs";
 import { GiArtificialHive } from "react-icons/gi";
@@ -36,8 +38,8 @@ import { TbBrain } from "react-icons/tb";
 import { MdOutlineSchema } from "react-icons/md";
 import { BiNetworkChart } from "react-icons/bi";
 
-const SkillCard = ({ icon: Icon, title, skills, color }) => (
-  <Card className="group relative overflow-hidden bg-gray-900/80 border-gray-700 hover:scale-[1.02] transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/20">
+const SkillCard = ({ icon: Icon, title, skills, color, note, wide }) => (
+  <Card className={`${wide ? "md:col-span-2 lg:col-span-3" : ""} group relative overflow-hidden bg-gray-900/80 border-gray-700 hover:scale-[1.02] transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/20`}>
     <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[rgba(100,100,255,0.1)] to-transparent group-hover:via-[rgba(100,100,255,0.2)] animate-shimmer"></div>
     <CardContent className="p-6 relative z-10">
       <div className="flex items-center gap-4 mb-6">
@@ -50,6 +52,7 @@ const SkillCard = ({ icon: Icon, title, skills, color }) => (
           {title}
         </h3>
       </div>
+      {note && <p className="-mt-2 mb-5 text-sm text-gray-400 max-w-3xl">{note}</p>}
       <div className="flex flex-wrap gap-2">
         {skills.map((skill, index) => (
           <Badge
@@ -144,16 +147,36 @@ const SkillsSection = () => {
     },
     {
       icon: MonitorSmartphone,
-      title: "Voice, media & automation",
+      title: "Voice & generative media",
       color: "text-pink-400",
       skills: [
         { name: "Speech-to-text", icon: <TbBrain className="w-4 h-4 text-rose-300" /> },
         { name: "Text-to-speech", icon: <TbBrain className="w-4 h-4 text-sky-300" /> },
         { name: "Voice agents", icon: <GiArtificialHive className="w-4 h-4 text-amber-300" /> },
         { name: "LTX-2 / FLUX", icon: <BsStars className="w-4 h-4 text-fuchsia-300" /> },
+        { name: "Telephony & call scheduling", icon: <MonitorSmartphone className="w-4 h-4 text-emerald-300" /> },
+        { name: "Transcript analysis", icon: <TbBrain className="w-4 h-4 text-indigo-300" /> },
+      ],
+    },
+    {
+      icon: BiNetworkChart,
+      title: "Workflow automation",
+      color: "text-emerald-400",
+      wide: true,
+      note:
+        "I build new flows and clean up the ones teams already depend on: finding the steps that break, cutting manual hand-offs, and adding AI where it actually saves time.",
+      skills: [
         { name: "n8n", icon: <SiN8N className="w-4 h-4 text-orange-300" /> },
         { name: "Make.com", icon: <BiNetworkChart className="w-4 h-4 text-violet-300" /> },
-        { name: "Webhooks", icon: <BiNetworkChart className="w-4 h-4 text-gray-300" /> },
+        { name: "Monday.com", icon: <MdOutlineSchema className="w-4 h-4 text-pink-300" /> },
+        { name: "Zoho Recruit", icon: <SiZoho className="w-4 h-4 text-red-400" /> },
+        { name: "Zoho CRM", icon: <SiZoho className="w-4 h-4 text-yellow-300" /> },
+        { name: "Zoho Flow & Creator", icon: <SiZoho className="w-4 h-4 text-blue-300" /> },
+        { name: "Zoho Desk, Projects & more", icon: <SiZoho className="w-4 h-4 text-green-300" /> },
+        { name: "Microsoft Power Automate", icon: <FaMicrosoft className="w-4 h-4 text-sky-300" /> },
+        { name: "Power Apps & Power Platform", icon: <FaMicrosoft className="w-4 h-4 text-purple-300" /> },
+        { name: "Webhooks & APIs", icon: <BiNetworkChart className="w-4 h-4 text-gray-300" /> },
+        { name: "RPA / process automation", icon: <Cpu className="w-4 h-4 text-teal-300" /> },
       ],
     },
   ];
@@ -173,6 +196,8 @@ const SkillsSection = () => {
               title={category.title}
               skills={category.skills}
               color={category.color}
+              note={category.note}
+              wide={category.wide}
             />
           ))}
         </div>
