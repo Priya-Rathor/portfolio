@@ -3,13 +3,27 @@ import { useTransform, motion, useScroll } from "framer-motion";
 import { useRef } from "react";
 import PropTypes from "prop-types";
 
-const og = (repo) => `https://opengraph.githubassets.com/1/Priya-Rathor/${repo}`;
-
 const projects = [
+  {
+    title: "Webbee Recruitment Process",
+    description:
+      "Our hiring team used to spend days reading resumes and chasing candidates. I replaced that with one automated pipeline, from job posting to final handover. An LLM scores every applicant against the role using a vector database and writes down why, a voice agent (speech-to-text, LLM, text-to-speech) runs the screening call, and an auto-scored test covers the technical round. n8n and webhooks tie it together, and recruiters now do about 70% less by hand.",
+    link: "/projects/recruitment.svg",
+    color: "#2dd4bf",
+    tag: "Internal tool at Webbee",
+  },
+  {
+    title: "QRT Studio",
+    description:
+      "Type one line and get a storyboard, then a video. A self-hosted Mistral-7B (run with llama.cpp and tuned with LoRA) turns a rough idea into a shot-by-shot script, and LTX-2 and FLUX render the video and stills behind FastAPI services. Getting it to run well on RunPod meant quantization, CPU offloading and bfloat16, which cut VRAM use by about 35%. Content that used to take hours now takes roughly 80% less time.",
+    link: "/projects/qrt-studio.svg",
+    color: "#e879f9",
+    tag: "Side project · not public yet",
+  },
   {
     title: "Business Doctor",
     description:
-      "An advisor for people starting a business. It walks you through the executive summary, market analysis, financial projections and marketing plan one question at a time, streams its replies, searches the web with Tavily when it needs fresh facts, and summarises older turns so long chats stay on track. Built with FastAPI, LangGraph and LangChain.",
+      "A business advisor agent for people starting out. It talks you through market positioning, financial planning, operations and competitors, using LangGraph agents and Graph RAG over FAISS, ChromaDB and Neo4j so its answers stay grounded. The model is fine-tuned and runs locally, with FastAPI services on AWS SageMaker, PostgreSQL, MongoDB and Redis underneath, and LangSmith watching every run.",
     link: "https://i.postimg.cc/J7T03c99/Screenshot-2025-07-02-134909.png",
     color: "#5196fd",
     githubLink: "https://github.com/Priya-Rathor/AIBusinessDoctors",
@@ -19,7 +33,7 @@ const projects = [
     title: "TalkSync",
     description:
       "A Chrome extension that puts live translated captions on top of Google Meet, so people who don't share a language can still follow the call. Captions stream to a FastAPI server over a WebSocket, Gemini translates them, and Google Translate takes over if Gemini is down.",
-    link: og("TalkSync-AI"),
+    link: "/projects/talksync.svg",
     color: "#22d3ee",
     githubLink: "https://github.com/Priya-Rathor/TalkSync-AI",
   },
@@ -27,7 +41,7 @@ const projects = [
     title: "Smart Hire AI",
     description:
       "Upload a pile of resume PDFs, then search them the way you'd ask a colleague: \"React developers with two years and a CS degree\". Every resume becomes a structured profile in FAISS, and an LLM ranks the best matches. React and Node on the front, a FastAPI service with Gemini doing the AI work.",
-    link: og("Smart_Hire_AI"),
+    link: "/projects/smart-hire.svg",
     color: "#a78bfa",
     githubLink: "https://github.com/Priya-Rathor/Smart_Hire_AI",
   },
@@ -124,6 +138,7 @@ export default function Projects() {
                 targetScale={targetScale}
                 githubLink={project.githubLink}
                 liveLink={project.liveLink}
+                tag={project.tag}
               />
             );
           })}
@@ -144,6 +159,7 @@ function Card({
   targetScale,
   githubLink,
   liveLink,
+  tag,
 }) {
   const container = useRef(null);
   const scale = useTransform(progress, range, [1, targetScale]);
@@ -170,11 +186,7 @@ function Card({
               src={url}
               alt={`${title} screenshot`}
               loading="lazy"
-              className={
-                url.includes("opengraph.githubassets.com")
-                  ? "w-full h-full object-contain bg-white p-6"
-                  : "w-full h-full object-cover object-top bg-zinc-800"
-              }
+              className="w-full h-full object-cover object-top bg-zinc-800"
               initial={{ scale: 1 }}
               whileHover={{ scale: 1.05 }}
               transition={{ duration: 0.4 }}
@@ -211,6 +223,12 @@ function Card({
             <div className="mt-4 md:mt-auto pt-4">
               <div className="w-full h-[1px] bg-gray-800 mb-4 md:mb-6" />
               <div className="flex items-center gap-4">
+                {tag && (
+                  <span className="text-xs md:text-sm font-medium px-3 py-1 rounded-full bg-white/5 text-gray-300">
+                    {tag}
+                  </span>
+                )}
+                {githubLink && (
                 <motion.a
                   href={githubLink}
                   target="_blank"
@@ -236,6 +254,7 @@ function Card({
                     Code
                   </span>
                 </motion.a>
+                )}
 
                 {liveLink && (
                 <motion.a
@@ -284,6 +303,7 @@ Card.propTypes = {
   progress: PropTypes.object.isRequired,
   range: PropTypes.array.isRequired,
   targetScale: PropTypes.number.isRequired,
-  githubLink: PropTypes.string.isRequired,
+  githubLink: PropTypes.string,
+  tag: PropTypes.string,
   liveLink: PropTypes.string,
 };
