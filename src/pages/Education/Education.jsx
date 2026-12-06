@@ -12,9 +12,9 @@ const EducationSection = () => {
   const educationData = [
     {
       degree: "Master of Computer Applications (MCA)",
-      school: "A.P.J. Abdul Kalam Technical University",
+      school: "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
       mascot: "🎓",
-      year: "2022 - 2024",
+      year: "Sep 2022 – Jun 2024",
       achievements: ["CGPA 8.05", "Computer applications"],
       skills: ["Python", "JavaScript", "Data Structures", "Database Systems"],
       description:
@@ -22,9 +22,9 @@ const EducationSection = () => {
     },
     {
       degree: "Bachelor of Science in Mathematics",
-      school: "Dr Bhimrao Ambedkar University, Agra",
+      school: "Dr. Bhimrao Ambedkar University, Agra (DBRAU)",
       mascot: "📐",
-      year: "2019 - 2022",
+      year: "Sep 2019 – Aug 2022",
       achievements: ["Pure and applied mathematics"],
       skills: ["Calculus", "Linear Algebra", "Statistics", "Problem Solving"],
       description:
@@ -36,8 +36,7 @@ const EducationSection = () => {
 
   const certificates = [
     "Data Science & Machine Learning, Coding Ninjas",
-    "Generative AI, Microsoft & LinkedIn",
-    "Developer Job Simulation, Accenture Nordics (Forage)",
+    "Generative AI, Microsoft & LinkedIn Learning",
   ];
 
   const containerVariants = {
@@ -162,7 +161,7 @@ const EducationSection = () => {
           <h3 className="mb-4 flex items-center gap-2 text-xl font-bold text-white">
             <Award className="h-5 w-5 text-teal-400" /> Certificates
           </h3>
-          <ul className="grid gap-3 md:grid-cols-3">
+          <ul className="grid gap-3 md:grid-cols-2">
             {certificates.map((c) => (
               <li key={c} className="rounded-lg bg-teal-500/10 px-4 py-3 text-sm text-teal-300">{c}</li>
             ))}
