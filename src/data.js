@@ -1,306 +1,135 @@
-// Everything the site says lives here, so updating the portfolio
-// means editing this one file.
+// All the words on the site live in this file.
 
-export const links = {
+export const profile = {
+  name: "Priya Rathor",
+  title: "GenAI Engineer",
+  tagline: "I build RAG systems, agents and voice bots that real teams use every day.",
   email: "rathorpriya1718@gmail.com",
   github: "https://github.com/Priya-Rathor",
   linkedin: "https://www.linkedin.com/in/priya-rathor-ai/",
-  linkedinPosts: "https://www.linkedin.com/in/priya-rathor-ai/recent-activity/all/",
+  posts: "https://www.linkedin.com/in/priya-rathor-ai/recent-activity/all/",
   resume:
     "https://drive.google.com/file/d/1TVu_9GYs4mKc7ykEcRaz67CjpTlIMQDW/view?usp=sharing",
-  avatar: "https://github.com/Priya-Rathor.png?size=480",
 };
 
 const gh = (repo) => `https://github.com/Priya-Rathor/${repo}`;
+const og = (repo) => `https://opengraph.githubassets.com/1/Priya-Rathor/${repo}`;
 
-export const numbers = [
-  { value: "~70%", label: "less manual work for our recruiters at WebBee" },
-  { value: "99%+", label: "uptime across 4 LLM services I run on AWS" },
-  { value: "<1s", label: "retrieval over large document sets" },
-  { value: "2+ yrs", label: "shipping GenAI to people who use it daily" },
-];
-
-export const pipeline = [
-  { step: "Job posted", note: "recruiter fills a short form" },
-  { step: "Applications in", note: "resumes parsed on arrival" },
-  { step: "LLM + vector search", note: "every resume scored against the job" },
-  { step: "Shortlist", note: "with a written reason for each pick" },
-  { step: "Voice screening", note: "AI runs the first call" },
-  { step: "Assessment", note: "auto-scored technical round" },
-  { step: "Ready shortlist", note: "lands with the recruiter" },
+export const jobs = [
+  {
+    when: "Apr 2026 — Present",
+    role: "Applied AI Engineer",
+    company: "WebBee Global",
+    place: "Agra",
+    text:
+      "I built our internal hiring system from scratch. It reads every resume, scores it against the job with vector search and writes down why, so a recruiter can disagree in seconds. A voice agent runs the first screening call, an auto-scored test covers the technical round, and n8n stitches the steps together. Recruiters now spend about 70% less time on manual work.",
+    tech: ["LangChain", "Vector DB", "Speech-to-text", "Text-to-speech", "FastAPI", "n8n"],
+  },
+  {
+    when: "Jan — Mar 2026",
+    role: "AI Developer (Freelance)",
+    company: "Loop Techno Systems",
+    place: "Greater Noida",
+    text:
+      "Three months on generative video. I trained and fine-tuned GAN and LLM-based models, got large models running on small GPUs with AirLLM, and spent most days running experiments to make the output look better and arrive faster.",
+    tech: ["PyTorch", "GANs", "AirLLM", "Fine-tuning"],
+  },
+  {
+    when: "Nov 2024 — Dec 2025",
+    role: "Python Developer, GenAI",
+    company: "OMR India Outsources",
+    place: "Agra",
+    text:
+      "My first job shipping GenAI to production. I built RAG pipelines that searched large document sets in under a second, plugged GPT and Mistral into live apps, and traced everything in LangSmith so we caught hallucinations before users did. I also ran four LLM APIs on AWS with 99%+ uptime and connected their output to business tools with n8n and Make.com.",
+    tech: ["LangGraph", "FAISS", "Weaviate", "LangSmith", "AWS", "Docker", "GitHub Actions"],
+  },
 ];
 
 export const featured = [
   {
     name: "TalkSync",
-    kind: "Chrome extension",
-    tags: ["Voice", "Agents"],
-    blurb:
-      "Live translated captions on top of a Google Meet call, so people who don't share a language can still follow the meeting. The extension streams captions to a FastAPI backend over a WebSocket. Gemini translates them, and Google Translate takes over if Gemini is down.",
-    stack: ["FastAPI", "WebSockets", "Gemini", "Manifest V3"],
-    code: gh("TalkSync-AI"),
+    repo: "TalkSync-AI",
+    text:
+      "A Chrome extension that puts live translated captions on top of Google Meet. Captions stream to a FastAPI server over a WebSocket, Gemini translates them, and Google Translate steps in if Gemini is unavailable.",
+    tech: ["Chrome extension", "FastAPI", "WebSockets", "Gemini"],
   },
   {
     name: "Smart Hire AI",
-    kind: "Recruiting tool",
-    tags: ["RAG", "Full-stack"],
-    blurb:
-      "Drop in a pile of resume PDFs, then search them the way you'd ask a colleague: \"React devs with two years and a CS degree\". Each resume becomes a structured profile, goes into FAISS, and the best matches get ranked by an LLM.",
-    stack: ["React", "Node", "FastAPI", "Gemini", "FAISS"],
-    code: gh("Smart_Hire_AI"),
+    repo: "Smart_Hire_AI",
+    text:
+      "Upload a stack of resume PDFs, then search them the way you'd ask a colleague. Each resume becomes a structured profile in FAISS, and an LLM ranks the best matches for your question.",
+    tech: ["React", "Node", "FastAPI", "Gemini", "FAISS"],
   },
   {
     name: "Business Doctor",
-    kind: "Advisor agent",
-    tags: ["Agents", "RAG"],
-    blurb:
-      "A chatbot for people starting a business. It walks you through the market, the numbers and the marketing plan one question at a time, searches the web when it needs fresh facts, and remembers where you left off.",
-    stack: ["LangGraph", "FastAPI", "Tavily", "Streaming"],
-    code: gh("AIBusinessDoctors"),
+    repo: "AIBusinessDoctors",
     live: "https://businessdoctorclientfrontend.vercel.app/",
+    text:
+      "An advisor for people starting a business. It talks you through the market, the numbers and the marketing plan, looks things up on the web when it needs to, and remembers where you left off.",
+    tech: ["LangGraph", "FastAPI", "Tavily", "Streaming"],
   },
   {
     name: "ChatWithDoc",
-    kind: "Document Q&A",
-    tags: ["RAG"],
-    blurb:
-      "Upload a PDF or Word file and ask it questions. Every answer comes with the passages it was built from, so you can check it instead of taking the model's word for it.",
-    stack: ["FastAPI", "sentence-transformers", "FAISS", "Gemini"],
-    code: gh("chatwithDoc"),
+    repo: "chatwithDoc",
     live: "https://priya-rathor.github.io/chatwithDoc/",
-  },
-  {
-    name: "NeoCareerAI",
-    kind: "Hackathon build",
-    tags: ["Agents"],
-    blurb:
-      "A career assistant I built for a GenAI agents hackathon. It helps with your resume, finds roles that fit and runs mock interviews, with LangGraph deciding which helper should take each request.",
-    stack: ["LangGraph", "FastAPI", "OpenAI", "Gemini"],
-    code: gh("NeoCareerAI"),
-    live: "https://priya-rathor.github.io/NeoCareerAI/",
+    text:
+      "Ask questions about a PDF or Word file. Answers come with the passages they were built from, so you can check them instead of trusting the model.",
+    tech: ["FastAPI", "sentence-transformers", "FAISS", "Gemini"],
   },
   {
     name: "Reddit Persona Analyzer",
-    kind: "UX research",
-    tags: ["Agents"],
-    blurb:
-      "Point it at a Reddit username and it reads their public posts and comments, then writes up a persona: interests, tone, how they write. Handy for UX research, and a little unsettling to try on yourself.",
-    stack: ["Python", "LLM", "Reddit API"],
-    code: gh("reddit_persona_analyzer"),
+    repo: "reddit_persona_analyzer",
     live: "https://priya-rathor.github.io/reddit_persona_analyzer/",
+    text:
+      "Give it a Reddit username and it reads that person's public posts and comments, then writes a short persona: what they care about, how they talk, how they write.",
+    tech: ["Python", "LLM", "Reddit API"],
   },
-];
+  {
+    name: "NeoCareerAI",
+    repo: "NeoCareerAI",
+    live: "https://priya-rathor.github.io/NeoCareerAI/",
+    text:
+      "A career assistant from a GenAI agents hackathon. It helps with your resume, suggests roles and runs mock interviews, with LangGraph sending each request to the right helper.",
+    tech: ["LangGraph", "FastAPI", "OpenAI"],
+  },
+].map((p) => ({ ...p, code: gh(p.repo), image: og(p.repo) }));
 
-export const more = [
-  {
-    name: "Multi-agent writer",
-    tags: ["Agents"],
-    line: "Researcher, analyst and writer agents pass one task along in LangGraph.",
-    code: gh("RAG-Multiagent-Project"),
-  },
-  {
-    name: "Voice Assistant",
-    tags: ["Voice"],
-    line: "Speak, it transcribes, asks Gemini and reads the answer back.",
-    code: gh("Voice-Assistant"),
-  },
-  {
-    name: "AI_INNOV_JAM",
-    tags: ["Agents"],
-    line: "Grades student answers with GPT, Gemini and Groq side by side.",
-    code: gh("AI_INNOV_JAM"),
-  },
-  {
-    name: "Assessmentor",
-    tags: ["Full-stack"],
-    line: "Online assessment platform: Express and MongoDB API, AI grading service.",
-    code: gh("assessmentor_backend"),
-    live: "https://assessmentor-frontend.vercel.app/",
-  },
-  {
-    name: "PDF Q&A",
-    tags: ["RAG"],
-    line: "Ask questions about your own PDFs with LangChain, Chroma and Gemini.",
-    code: gh("RAG-Project"),
-  },
-  {
-    name: "Medical Chatbot",
-    tags: ["RAG"],
-    line: "Answers from a medical reference book stored in Pinecone.",
-    code: gh("Medical-Chatbot"),
-  },
-  {
-    name: "Semantic Quote Search",
-    tags: ["RAG", "ML"],
-    line: "Find quotes by meaning with a fine-tuned sentence-transformer.",
-    code: gh("SemanticQuoteRetrieverSite"),
-  },
-  {
-    name: "Production Delay Predictor",
-    tags: ["ML"],
-    line: "Flags ERPNext manufacturing jobs that are likely to run late.",
-    code: gh("production_delay_Model"),
-  },
-  {
-    name: "Support Ticket Classifier",
-    tags: ["ML"],
-    line: "Sorts tickets by issue type and urgency and pulls out key details.",
-    code: gh("CustomerSupportTicketClassifier"),
-  },
-  {
-    name: "Book Recommender",
-    tags: ["ML"],
-    line: "Collaborative filtering on book ratings, served with Flask.",
-    code: gh("BookRecommenderSystem"),
-    live: "https://bookrecommendersystem-l6s0.onrender.com/",
-  },
-  {
-    name: "Review Insights",
-    tags: ["ML", "RAG"],
-    line: "Cleans e-commerce reviews and answers questions about them.",
-    code: gh("CustomerReviewSite"),
-  },
-  {
-    name: "Resume ATS Checker",
-    tags: ["Full-stack"],
-    line: "Compares a resume with a job description and lists what's missing.",
-    code: gh("ResumeATS"),
-  },
-  {
-    name: "AI Cheat Sheet Creator",
-    tags: ["Full-stack"],
-    line: "Type a topic, get a one-page cheat sheet. React, Node and Python.",
-    code: gh("AICheatSheetCreator"),
-  },
-  {
-    name: "Interview Question Generator",
-    tags: ["RAG"],
-    line: "Turns a PDF into interview questions and answers, exported to CSV.",
-    code: gh("InterviewQuesCreatorAPP"),
-  },
-  {
-    name: "MCQ Generator",
-    tags: ["Agents"],
-    line: "Pick a subject and a count, get a multiple-choice quiz.",
-    code: gh("MCQ_project"),
-  },
-  {
-    name: "CrewAI Blog Writer",
-    tags: ["Agents"],
-    line: "Two agents research a YouTube channel and write a blog post from it.",
-    code: gh("crewAI"),
-  },
-  {
-    name: "Telegram Bot",
-    tags: ["Agents"],
-    line: "An OpenAI chat bot for Telegram, built with aiogram.",
-    code: gh("TelegramChatbot"),
-  },
-  {
-    name: "Warehouse SKU Mapper",
-    tags: ["Full-stack"],
-    line: "Suggests SKU mappings for products that aren't mapped yet.",
-    code: gh("Warehouse-Management-System-Development"),
-  },
-  {
-    name: "Job Portal",
-    tags: ["Full-stack"],
-    line: "MERN job board where employers post and candidates apply.",
-    code: gh("JOB_SEEKING_WEBSITE"),
-  },
-  {
-    name: "ML notebooks",
-    tags: ["ML"],
-    line: "My notes from regression to neural nets, plus interview Q&A.",
-    code: gh("Machine-learning"),
-  },
-];
-
-export const filters = ["All", "Agents", "RAG", "Voice", "ML", "Full-stack"];
-
-export const jobs = [
-  {
-    role: "Applied AI Engineer",
-    company: "WebBee Global",
-    where: "Agra · Full-time",
-    when: "Apr 2026 – now",
-    summary: "Building AI tools for our own hiring team.",
-    points: [
-      "Built the recruitment system end to end: job creation, application intake, LLM resume screening, candidate messages and live status tracking.",
-      "Wrote the resume scoring engine. It matches candidates to the job with a vector database and gives a plain reason for every shortlist, so recruiters can disagree with it.",
-      "Set up AI voice interviews (LLM, speech-to-text, text-to-speech) with scheduling, transcripts and scorecards.",
-      "Added an auto-scored assessment round and connected the whole thing with n8n and webhooks. Recruiters now do about 70% less by hand.",
-    ],
-  },
-  {
-    role: "AI Developer",
-    company: "Loop Techno Systems",
-    where: "Greater Noida · Freelance",
-    when: "Jan – Mar 2026",
-    summary: "A short stint on generative video.",
-    points: [
-      "Trained and fine-tuned GAN and LLM-based models for AI video generation.",
-      "Used AirLLM to run large models on GPUs that really shouldn't have been able to hold them.",
-      "Ran a lot of experiments on architectures and training settings to get better output, faster.",
-    ],
-  },
-  {
-    role: "Python Developer, GenAI",
-    company: "OMR India Outsources",
-    where: "Agra · Full-time",
-    when: "Nov 2024 – Dec 2025",
-    summary: "My first job putting GenAI into real production work.",
-    points: [
-      "Built RAG pipelines with LangChain, LangGraph, FAISS and Weaviate, with sub-second search over large document sets.",
-      "Brought OpenAI GPT and Mistral into production apps and traced every chain in LangSmith, which is how we caught most hallucinations early.",
-      "Deployed 4 LLM APIs on AWS (EC2, S3, RDS) with FastAPI, Docker and GitHub Actions. They stayed up more than 99% of the time.",
-      "Wired LLM output into business systems with n8n and Make.com while keeping token bills sensible.",
-    ],
-  },
-];
-
-export const toolkit = [
-  { group: "Models", items: "OpenAI, Claude, Gemini, Mistral, Llama, Hugging Face" },
-  { group: "Agents & RAG", items: "LangChain, LangGraph, LangSmith, MCP, CrewAI" },
-  { group: "Vector stores", items: "FAISS, Pinecone, ChromaDB, Weaviate, Qdrant" },
-  { group: "Backend", items: "Python, FastAPI, PostgreSQL, MongoDB, Redis" },
-  { group: "Infra", items: "AWS (EC2, S3, RDS), Docker, GitHub Actions, RunPod" },
-  { group: "Automation", items: "n8n, Make.com, webhooks" },
-  { group: "Front end, when needed", items: "React, Tailwind, plain JavaScript" },
-];
-
-export const quirks = [
-  "I'll rewrite a prompt eleven times before admitting the retriever was the problem.",
-  "If it isn't traced, I don't believe it happened.",
-  "Every new agent framework gets at least one evening of my attention.",
-];
+// Everything for the archive page, newest first.
+export const archive = [
+  { year: 2026, name: "TalkSync", made: "Side project", tech: ["FastAPI", "WebSockets", "Gemini"], repo: "TalkSync-AI" },
+  { year: 2026, name: "Hiring pipeline", made: "WebBee Global", tech: ["LangChain", "Voice AI", "n8n"], private: true },
+  { year: 2026, name: "QRT Studio", made: "Side project", tech: ["LTX-2", "FLUX", "Mistral-7B"], private: true },
+  { year: 2026, name: "Multi-agent writer", made: "Side project", tech: ["LangGraph", "Gemini"], repo: "RAG-Multiagent-Project" },
+  { year: 2026, name: "PDF Q&A", made: "Side project", tech: ["LangChain", "Chroma", "Gemini"], repo: "RAG-Project" },
+  { year: 2026, name: "Voice Assistant", made: "Side project", tech: ["Speech-to-text", "Gemini", "FastAPI"], repo: "Voice-Assistant" },
+  { year: 2025, name: "Smart Hire AI", made: "Side project", tech: ["React", "Node", "FAISS"], repo: "Smart_Hire_AI" },
+  { year: 2025, name: "Business Doctor", made: "Side project", tech: ["LangGraph", "Tavily"], repo: "AIBusinessDoctors", live: "https://businessdoctorclientfrontend.vercel.app/" },
+  { year: 2025, name: "ChatWithDoc", made: "Side project", tech: ["FAISS", "Gemini"], repo: "chatwithDoc", live: "https://priya-rathor.github.io/chatwithDoc/" },
+  { year: 2025, name: "NeoCareerAI", made: "Hackathon", tech: ["LangGraph", "OpenAI"], repo: "NeoCareerAI", live: "https://priya-rathor.github.io/NeoCareerAI/" },
+  { year: 2025, name: "Reddit Persona Analyzer", made: "Side project", tech: ["Python", "LLM"], repo: "reddit_persona_analyzer", live: "https://priya-rathor.github.io/reddit_persona_analyzer/" },
+  { year: 2025, name: "Assessmentor", made: "Side project", tech: ["Express", "MongoDB", "LLM"], repo: "assessmentor_backend", live: "https://assessmentor-frontend.vercel.app/" },
+  { year: 2025, name: "Production delay predictor", made: "Side project", tech: ["Python", "ML", "ERPNext"], repo: "production_delay_Model" },
+  { year: 2025, name: "Support ticket classifier", made: "Side project", tech: ["NLP", "Gradio"], repo: "CustomerSupportTicketClassifier" },
+  { year: 2025, name: "Semantic quote search", made: "Side project", tech: ["sentence-transformers", "RAG"], repo: "SemanticQuoteRetrieverSite" },
+  { year: 2025, name: "Review insights", made: "Side project", tech: ["Pandas", "FastAPI", "LLM"], repo: "CustomerReviewSite" },
+  { year: 2025, name: "Book recommender", made: "Side project", tech: ["Collaborative filtering", "Flask"], repo: "BookRecommenderSystem", live: "https://bookrecommendersystem-l6s0.onrender.com/" },
+  { year: 2025, name: "Warehouse SKU mapper", made: "Side project", tech: ["Python", "SQLite"], repo: "Warehouse-Management-System-Development" },
+  { year: 2025, name: "AI cheat sheet creator", made: "Side project", tech: ["React", "Node", "Python"], repo: "AICheatSheetCreator" },
+  { year: 2025, name: "Answer grading (AI_INNOV_JAM)", made: "Hackathon", tech: ["GPT", "Gemini", "Groq"], repo: "AI_INNOV_JAM" },
+  { year: 2025, name: "Interview question generator", made: "Side project", tech: ["LangChain", "FastAPI"], repo: "InterviewQuesCreatorAPP" },
+  { year: 2025, name: "Resume ATS checker", made: "Side project", tech: ["Flask", "Gemini"], repo: "ResumeATS" },
+  { year: 2025, name: "Medical chatbot", made: "Side project", tech: ["LangChain", "Pinecone", "Flask"], repo: "Medical-Chatbot" },
+  { year: 2025, name: "MCQ generator", made: "Side project", tech: ["LangChain"], repo: "MCQ_project" },
+  { year: 2025, name: "CrewAI blog writer", made: "Side project", tech: ["CrewAI"], repo: "crewAI" },
+  { year: 2025, name: "Telegram bot", made: "Side project", tech: ["aiogram", "OpenAI"], repo: "TelegramChatbot" },
+  { year: 2025, name: "ML notebooks", made: "Notes", tech: ["Python", "Jupyter"], repo: "Machine-learning" },
+  { year: 2024, name: "Exam PDF parser", made: "Side project", tech: ["FastAPI", "OpenAI"], repo: "aiPdfParser" },
+  { year: 2024, name: "Job portal", made: "Side project", tech: ["MongoDB", "Express", "Node"], repo: "JOB_SEEKING_WEBSITE" },
+].map((p) => ({ ...p, code: p.repo ? gh(p.repo) : null }));
 
 export const posts = [
-  {
-    title: "ML or DL first?",
-    line: "Why I still think machine learning basics should come before deep learning, and where each one actually wins.",
-  },
-  {
-    title: "What a cats vs dogs classifier taught me",
-    line: "A beginner CNN project that ended up teaching me feature extraction, augmentation and why models overfit.",
-  },
-  {
-    title: "Demos are easy, production isn't",
-    line: "LLM apps are distributed systems built around a model. Notes on evaluation, orchestration and monitoring.",
-  },
-  {
-    title: "Twelve years of AI, in order",
-    line: "From AlexNet to LoRA: how the breakthroughs stacked up, and why most of them only looked sudden.",
-  },
-];
-
-export const education = [
-  { title: "MCA", place: "AKTU", detail: "CGPA 8.05" },
-  { title: "BSc, Mathematics", place: "Dr Bhimrao Ambedkar University", detail: "" },
-];
-
-export const certs = [
-  "Data Science & Machine Learning, Coding Ninjas",
-  "Generative AI, Microsoft & LinkedIn",
-  "Developer Job Simulation, Accenture Nordics (Forage)",
+  { title: "ML or DL first? Why I'd still learn the basics before deep learning", tag: "Learning AI" },
+  { title: "What a cats vs dogs classifier taught me about CNNs", tag: "Deep learning" },
+  { title: "AI demos are easy. Production is a distributed system.", tag: "LLM engineering" },
+  { title: "Twelve years of AI breakthroughs, from AlexNet to LoRA", tag: "History" },
 ];
